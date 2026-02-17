@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="max-min/max-min.csproj" />
+  <Project Path="student-grades/student-grades.csproj" />
+</Solution>
